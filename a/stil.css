@@ -155,3 +155,7 @@ footer small{display:block;margin-top:18px;color:var(--soft);font-size:14px}
 /* telefonda kaydirirken ayarlar kadranin altindan gecer, ustune binmez */
 @media(max-width:860px){.kad #buyuk{box-shadow:0 0 0 100vmax #fff;clip-path:inset(-10px -100vmax -14px)}}
 #buyuk.duz canvas{display:none}#tur[hidden]{display:none}
+/*hava*/.kb{font-size:clamp(36px,4.8vw,64px);max-width:15em;overflow-wrap:anywhere}.kg{margin-top:20px;max-width:38em;font-size:clamp(18px,1.5vw,20px);line-height:1.5;color:#33373c}.kh{font-size:clamp(26px,3vw,36px);margin-top:clamp(40px,5vw,72px)}.kh+#adim{margin-top:32px}
+.kd{padding-top:0;padding-bottom:0}.kd p,.kd>p:first-of-type{font-size:17px;line-height:1.6}.kd h2:first-child{margin-top:0}.kd .yol{margin-top:12px;padding:12px 16px;background:var(--wash);border-radius:10px;font-size:15px;color:#33373c;text-align:left}
+.kd p a{display:inline-flex;align-items:center;min-height:44px}
+.hy{margin-top:10px;font-size:15px}.hy a{display:inline-flex;align-items:center;min-height:44px}/*hava son*/
